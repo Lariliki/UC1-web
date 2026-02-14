@@ -1,0 +1,57 @@
+<H1>INPUTS</H1>
+<p>Atividade 01</p>
+<hr/>
+
+<form onsubmit="salvar()">
+
+<p>Nome completo</p>
+<input minlength="3" required class ="inputNome"/>
+
+<p>E-mail:</p>
+<input type="email" required class="inputEmail" />
+
+<p>Idade:</p>
+<input type="number" required class="inputIdade" />
+
+<p>Data de nascimento:</p>
+<input type="date" required class="inputNascimento" />
+
+<p>Telefone</p>
+<input type="tel" required class="inputTelefone" />
+
+<p>Estado:</p>
+<select id="estados" name="estados">
+        <option value="">-- Selecione --</option>
+        <option value="Rio de Janeiro">Rio de Janeiro</option>
+        <option value="São Paulo">São Paulo</option>
+        <option value="Espirito Santo">Espirito Santo</option>
+        <option value="Minas Gerais">Minas Gerais</option>
+    </select>
+
+    <p>Observações:</p>
+    <textarea></textarea>
+    
+    <br/><br/>
+    
+    <button>Salvar</button>
+</form>
+    
+
+<script>
+
+    function salvar(){
+        let nome = document.querySelector(".inputNome").value
+
+        let email = document.querySelector(".inputEmail").value
+    
+        let idade = document.querySelector(".inputIdade").value
+
+        let nascimento = document.querySelector(".inputNascimento").value
+
+        let telefone = document.querySelector(".inputTelefone").value
+
+
+        alert("Seja bem vindo" + nome + "\n" + email + "\n" + idade + "\n" + nascimento + "\n" + telefone )
+    }
+
+</script>

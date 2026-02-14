@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demonstracao</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+    <link rel="stylesheet" href="./08_demonstracao.css">
+</head>
+
+<body>
+
+    <div class="container-fluid">
+        <!-- Menu lateral -->
+        <div class="row">
+
+            <div class="col-2 menuLateral">
+
+                <div class="text-center mt-4">
+
+                    <img width="70" src="https://viskoo.com.br/wp-content/uploads/ia-gerando-imagens.webp"
+                        class="rounded-circle" alt="...">
+                    <h1 class="fs-4">Conras System</h1>
+
+                </div>
+
+                <!-- Lista principal -->
+
+                <div class="list-group">
+                    <a href="#" class="list-group-item list-group-item-action" aria-current="true">
+                        Inicio
+                    </a>
+                    <a href="#" class="list-group-item list-group-item-action ">Usuários</a>
+                    <a href="#" class="list-group-item list-group-item-action">Produtos</a>
+                    
+                </div >
+
+                <div class="text-center menuLateralPerfil">
+
+                    <img width="50" src="https://viskoo.com.br/wp-content/uploads/ia-gerando-imagens.webp"
+                        class="rounded-circle" alt="...">
+
+
+                    <div class="btn-group dropend" role="group">
+                        <button class="btn dropdown-toggle" data-bs-toggle="dropdown">
+
+                            Perfil
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Editar</a></li>
+                            <li><a class="dropdown-item" href="#">Sair</a></li>
+                        </ul>
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- Conteúdo principal -->
+            <div class=col-8>
+
+                <!-- Introdução -->
+                <div class="mt-4">
+                    <h2>Gerenciamento de usuários</h2>
+                    <hr />
+                </div>
+
+                <!-- Pesquisa e filtro-->
+                <div class="row">
+
+
+
+                    <div class="col-8">
+
+                        <div class="input-group mb-3">
+                            <input type="text" class="form-control" placeholder=Pesquisar...>
+                            <button class="btn btn-outline-secondary" type="button">🔎</button>
+                        </div>
+
+                    </div>
+
+
+                    <div class="col-4">
+
+                        <select class="form-select" aria-label="Default select example">
+                            <option selected disabled>Filtrar</option>
+                            <option value="1">Ativos</option>
+                            <option value="2">Inativos</option>
+
+                        </select>
+                    </div>
+
+                    <!-- Ícones do Bootstrap -->
+                    <link rel="stylesheet"
+                        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+                </div>
+
+                <!-- Cadastro -->
+                <div class="text-end mt-5 mb-3">
+                    <button class="btn btn-primary " data-bs-toggle="modal" data-bs-target="#exampleModal">
+                        Novo
+                    </button>
+
+                </div>
+
+                <!-- Tabela de listagem -->
+
+                <div>
+
+                    <!-- ID,nome e foto -->
+                    <table class="table table-striped table-hover">
+                        <thead>
+                            <tr class="table-dark">
+                                <th scope="col">#</th>
+                                <th scope="col">ID</th>
+                                <th scope="col">NOME</th>
+                                <th scope="col">FOTO</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">1</th>
+                                <td>123</td>
+                                <td>CONRADO</td>
+                                <td><img src="https://placehold.co/30" class="rounded-circle" alt="..."></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">2</th>
+                                <td>125</td>
+                                <td>GABRIEL</td>
+                                <td><img src="https://placehold.co/30" class="rounded-circle" alt="..."></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">3</th>
+                                <td>582</td>
+                                <td>LARISSA</td>
+                                <td><img src="https://placehold.co/30" class="rounded-circle" alt="..."></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Modals -->
+        <div>
+
+            <div class="modal fade" id="exampleModal" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h3 class="modal-title fs-5">Cadastro de novo usuário</h3>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body">
+                            <div class="mb-1">
+                                <label class="form-label w-100">
+                                    Digite seu nome
+                                    <input type="" class="form-control" placeholder="Nome completo">
+                                </label>
+                            </div>
+                        </div>
+                        <div class="modal-body">
+                            <div class=>
+                                <label class="form-label w-100">
+                                    Digite sua Senha
+                                    <input type="password" class="form-control" placeholder="Senha">
+                                </label>
+                            </div>
+                        </div>
+
+
+                        <div class="modal-footer">
+                            <button class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                            <button class="btn btn-primary">Salvar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

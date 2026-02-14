@@ -1,0 +1,38 @@
+<h1>DOM</h1>
+</p>Manipular HTML usando JavaScript</p>
+
+<hr/>
+
+<p class="texto_da_mensagem" >Aqui aparecerá uma mensagem</p> <!-- Class e Onclick são atributos para poder diferenciar-->
+<button onclick="textoMensagem()">Trocar mensagem</button>
+
+<hr/>
+
+<p class="sol_lua"></p>
+
+<button onclick="botaosol()">🌞</button>
+<button onclick="botaolua()">🌙</button>
+
+<script>
+
+    function textoMensagem (){
+
+        let mensagem = "Acredite nos seus sonhos!"
+        document.querySelector (".texto_da_mensagem").innerHTML = mensagem
+
+    }
+
+    function botaosol   (){
+
+        let mensagemsol = "Bom dia"
+        document.querySelector (".sol_lua").innerHTML = mensagemsol
+    }
+    function botaolua (){
+
+        let mensagemlua = "Boa Noite"
+        document.querySelector (".sol_lua").innerHTML = mensagemlua
+
+
+    }
+</script>
+

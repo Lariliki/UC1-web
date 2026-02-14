@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=SN+Pro:wght@200..900&display=swap');
+body{
+    font-family: "SN Pro", sans-serif;
+    background-color: #333;
+    color: #f5f5f5;
+    margin: 50px;
+    
+}
+
+.menuSuperior{
+    background-color: #111;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px aqua;
+
+    /*ESPAÇAMENTOS*/
+    margin: 0px 0px 40px 00px; /*Espaço por fora */ /* ordem dos px = igual relogio sentido horario ⬆ ➡ ⬇ ⬅ */
+    padding: 100px;/*Espaço por dentro */
+}
+.menuSuperiorBotao{
+
+    color: #111;
+    background-color: rgb(142, 226, 226);
+    text-decoration:none;
+    padding: 10px 25px;
+    margin: 10px;
+    border-radius: 5px;
+    box-shadow: 1px 2px 3px rgb(250, 253, 253);
+}
+.menuSuperiorBotao:hover{
+    background-color: aqua;
+    transition: 0.3s;
+}
+
+.card{
+    background-color: #111;
+    width: 300px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.cardBotao{
+    background-color: #999525;
+    border: none;
+    width: 100%;
+    margin: 0px;
+}
